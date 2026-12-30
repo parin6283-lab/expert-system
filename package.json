@@ -1,0 +1,20 @@
+{
+  "name": "santa-akter-qr-system",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Mobile-first, owner-authorized WhatsApp multi-session QR dashboard",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node --watch server.js"
+  },
+  "engines": { "node": ">=20.0.0" },
+  "dependencies": {
+    "@whiskeysockets/baileys": "6.7.18",
+    "express": "4.21.2",
+    "helmet": "8.0.0",
+    "express-rate-limit": "7.5.0",
+    "qrcode": "1.5.4",
+    "pino": "9.6.0"
+  }
+}
